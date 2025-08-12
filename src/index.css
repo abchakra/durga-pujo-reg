@@ -1,0 +1,28 @@
+/* --- Styles for the Message Box Notification --- */
+.message-box {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #4caf50; /* Green for success */
+  color: white;
+  padding: 15px 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+  pointer-events: none; /* Allows clicks to pass through when not visible */
+  font-family: "Inter", sans-serif; /* Ensure consistent font */
+  min-width: 250px; /* Minimum width for readability */
+  text-align: center;
+}
+
+.message-box.show {
+  opacity: 1;
+  pointer-events: all; /* Allows clicks when visible */
+}
+
+.message-box.error {
+  background-color: #f44336; /* Red for error messages */
+}
